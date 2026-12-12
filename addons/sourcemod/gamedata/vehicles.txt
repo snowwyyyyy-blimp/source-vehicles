@@ -25,6 +25,7 @@
 			"game"	"cstrike"
 			"game"	"bms"
 			"game"	"hl2mp"
+			"game"	"left4dead2"
 		}
 		
 		"Signatures"
@@ -33,6 +34,11 @@
 			{
 				"linux"		"@_ZN11CBasePlayer15CanEnterVehicleEP14IServerVehiclei"
 				"windows"	"\x55\x8B\xEC\x56\x57\x8B\x7D\x08\x8B\xF1\xFF\x75\x0C"
+			}
+			"CPlayerMove::SetupMove"
+			{
+				"linux"		"@_ZN11CPlayerMove9SetupMoveEP11CBasePlayerP8CUserCmdP11IMoveHelperP9CMoveData"
+				"windows"	"\x55\x8B\xEC\x83\xEC\x60\x53\x56\x8B\x75\x14"
 			}
 		}
 		
@@ -238,24 +244,6 @@
 		}
 	}
 	
-	"#default"
-	{
-		"#supported"
-		{
-			"game"	"tf"
-			"game"	"cstrike"
-			"game"	"hl2mp"
-		}
-		"Signatures"
-		{
-			"CPlayerMove::SetupMove"
-			{
-				"linux"		"@_ZN11CPlayerMove9SetupMoveEP11CBasePlayerP8CUserCmdP11IMoveHelperP9CMoveData"
-				"windows"	"\x55\x8B\xEC\x83\xEC\x60\x53\x56\x8B\x75\x14"
-			}
-		}
-	}
-	
 	"tf"
 	{
 		"Signatures"
@@ -377,6 +365,25 @@
 			{
 				"linux"		"414"
 				"windows"	"413"
+			}
+		}
+	}
+	
+	"left4dead2"
+	{
+		"Offsets"
+		{
+			"CBaseAnimating::StudioFrameAdvance"
+			{
+				"windows"	"202"
+			}
+			"CBasePlayer::GetInVehicle"
+			{
+				"windows"	"422"
+			}
+			"CBasePlayer::LeaveVehicle"
+			{
+				"windows"	"423"
 			}
 		}
 	}
